@@ -1,24 +1,21 @@
-import { HeroSection } from "@/sections/HeroSection";
-import { AboutSection } from "@/sections/AboutSection";
-import { SkillsSection } from "@/sections/SkillsSection";
-import { ProjectsSection } from "@/sections/ProjectsSection";
-import { ExperienceSection } from "@/sections/ExperienceSection";
-import { NotesSection } from "@/sections/NotesSection";
-import { ContactSection } from "@/sections/ContactSection";
-import { FooterSection } from "@/sections/FooterSection";
+import { Routes, Route } from "react-router-dom";
+import { HomePage } from "@/pages/HomePage";
+import { ProjectsPage } from "@/pages/ProjectsPage";
+import { NotesPage } from "@/pages/NotesPage";
+import { ProjectDetail } from "@/pages/ProjectDetail";
+import { NoteDetail } from "@/pages/NoteDetail";
+import { SkillDetailPage } from "@/pages/SkillDetailPage";
 
 function App() {
   return (
-    <main className="bg-ink">
-      <HeroSection />
-      <AboutSection />
-      <SkillsSection />
-      <ProjectsSection />
-      <ExperienceSection />
-      <NotesSection />
-      <ContactSection />
-      <FooterSection />
-    </main>
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/projects" element={<ProjectsPage />} />
+      <Route path="/notes" element={<NotesPage />} />
+      <Route path="/project/:id" element={<ProjectDetail />} />
+      <Route path="/note/:id" element={<NoteDetail />} />
+      <Route path="/skill/:id" element={<SkillDetailPage />} />
+    </Routes>
   );
 }
 

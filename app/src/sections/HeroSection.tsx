@@ -19,6 +19,15 @@ export function HeroSection() {
 
       {/* Navigation */}
       <Navbar />
+
+      {/* Bottom gradient fade to white */}
+      <div
+        className="absolute bottom-0 left-0 right-0 z-10 pointer-events-none"
+        style={{
+          height: "200px",
+          background: "linear-gradient(to bottom, transparent 0%, #F4F1EA 100%)",
+        }}
+      />
     </section>
   );
 }

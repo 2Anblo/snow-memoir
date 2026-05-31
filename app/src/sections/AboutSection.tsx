@@ -1,47 +1,47 @@
 import { FadeIn } from "@/components/FadeIn";
-import { SectionTitle } from "@/components/SectionTitle";
+
+function SectionTitleLight({ title, subtitle }: { title: string; subtitle: string }) {
+  return (
+    <FadeIn className="mb-16 md:mb-24">
+      <div className="flex items-center gap-6 mb-4">
+        <div className="h-px w-12" style={{ backgroundColor: "rgba(142, 31, 31, 0.35)" }} />
+        <span className="text-xs tracking-[0.3em] uppercase" style={{ color: "#8A8178", fontFamily: "var(--font-body)" }}>
+          {subtitle}
+        </span>
+      </div>
+      <h2 className="text-3xl md:text-4xl font-normal" style={{ fontFamily: "var(--font-display)", letterSpacing: "-0.02em", color: "#0E0E0E" }}>
+        {title}
+      </h2>
+    </FadeIn>
+  );
+}
 
 export function AboutSection() {
   return (
-    <section id="about" className="relative bg-ink py-32 md:py-40 overflow-hidden">
-      {/* Paper texture overlay */}
-      <div className="absolute inset-0 paper-texture opacity-20" />
-
+    <section id="about" className="relative py-32 md:py-40 overflow-hidden" style={{ backgroundColor: "#F4F1EA" }}>
       <div className="relative z-10 max-w-4xl mx-auto px-6 md:px-8">
-        <SectionTitle title="关于" subtitle="About" />
-
+        <SectionTitleLight title="关于" subtitle="About" />
         <FadeIn delay={0.2}>
           <div className="space-y-8">
-            <p
-              className="text-lg md:text-xl text-snow/90 leading-relaxed"
-              style={{
-                fontFamily: "var(--font-display)",
-                lineHeight: "1.8",
-              }}
-            >
-              雪落无声，刀收无痕。
+            <p className="text-lg md:text-xl leading-relaxed" style={{ fontFamily: "var(--font-display)", color: "#0E0E0E", lineHeight: "1.8" }}>
+              代码如刀，后端为鞘。
             </p>
-
-            <p className="text-warm-gray leading-[1.9] text-base md:text-lg">
-              我是一名前端开发者，也涉猎 AI 与设计。和很多人一样，我不是从一开始就清楚自己要走向哪里——只是在每一个当下，把手中这件事做到最好。一行代码、一张设计稿、一篇笔记，都像是在雪地上留下的脚印，回头看时，才发现已经走出了一条路。
+            <p className="leading-[1.9] text-base md:text-lg" style={{ color: "#8A8178" }}>
+              我是一名后端 Java 工程师，日常与 Spring Boot、微服务架构、高并发系统打交道。写代码于我而言，不是堆砌功能，而是打磨一把趁手的工具——让它在关键时刻不出差错，在复杂场景中依然稳健。
             </p>
-
-            <p className="text-warm-gray leading-[1.9] text-base md:text-lg">
-              我相信技术应该有温度。不是为了炫技而堆叠复杂度，而是用最恰当的方式解决问题。在代码之外，我也用文字记录思考——关于产品、关于设计、关于那些安静却重要的瞬间。
+            <p className="leading-[1.9] text-base md:text-lg" style={{ color: "#8A8178" }}>
+              AI 是我接下来想深入探索的方向。不是追逐风口，而是好奇它如何与工程实践结合——让系统更聪明，让开发更高效，让产品更有温度。前端则是兴趣使然，这个网站就是我自己动手写的，因为有时候用代码表达想法，和用文字一样让人满足。
             </p>
-
             <div className="pt-8 flex items-center gap-4">
-              <div className="h-px w-16 bg-plum/50" />
-              <span className="text-sm text-antique-gold tracking-wide">
-                 quiet strength, deliberate craft
+              <div className="h-px w-16" style={{ backgroundColor: "rgba(142, 31, 31, 0.5)" }} />
+              <span className="text-sm tracking-wide" style={{ color: "#B79A5B" }}>
+                Java backend, AI curious, frontend by interest
               </span>
             </div>
           </div>
         </FadeIn>
       </div>
-
-      {/* Section divider */}
-      <div className="absolute bottom-0 left-0 right-0 section-divider" />
+      <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent 0%, rgba(142,31,31,0.2) 30%, rgba(142,31,31,0.2) 70%, transparent 100%)" }} />
     </section>
   );
 }

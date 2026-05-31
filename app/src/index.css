@@ -116,26 +116,26 @@
   }
 }
 
-/* Custom scrollbar */
+/* Custom scrollbar - light theme */
 ::-webkit-scrollbar {
   width: 4px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #0E0E0E;
+  background: #F4F1EA;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(142, 31, 31, 0.4);
+  background: rgba(142, 31, 31, 0.3);
   border-radius: 2px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(142, 31, 31, 0.6);
+  background: rgba(142, 31, 31, 0.5);
 }
 
-/* Selection color */
+/* Selection color - light theme */
 ::selection {
-  background: rgba(142, 31, 31, 0.3);
-  color: #F4F1EA;
+  background: rgba(142, 31, 31, 0.15);
+  color: #0E0E0E;
 }
